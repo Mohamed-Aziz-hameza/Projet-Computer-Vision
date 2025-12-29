@@ -1,0 +1,4 @@
+dataset original sur kaggle:
+https://www.kaggle.com/datasets/lorenzoarcioni/road-damage-dataset-potholes-cracks-and-manholes
+dataset.zip+test video sur google drive:
+https://drive.google.com/drive/folders/1zao6I1fzW7JqXWlT7x7c3_oK4lvqvaC3?usp=sharing
